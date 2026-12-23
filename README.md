@@ -47,6 +47,7 @@
 - **[CoinGecko](https://www.coingecko.com/)** - Provides comprehensive data on cryptocurrency prices, volumes, and market capitalization.
 - **[CoinMarketCap](https://coinmarketcap.com/)** - A widely used platform for tracking cryptocurrency prices and market data.
 - **[Sharpe](https://www.sharpe.ai/)** - AI-driven crypto trading intelligence for derivatives positioning, DEX flow, arbitrage, narratives, and sentiment.
+- **[Mooncatcher Wire](https://www.mooncatcherwire.com/)** - Free live crypto news wire ranked by market impact with search, topic pages, daily AI digest, trading Signals, and a no-key MCP server.
 
 ## Educational Resources
 
